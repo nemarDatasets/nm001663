@@ -1,0 +1,87 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Swart, J.C.": {
+      "orcid": "0000-0003-0989-332X"
+    },
+    "Michael J. Frank": {},
+    "Määttä, J.I.M.": {
+      "orcid": "0000-0002-1130-0557"
+    },
+    "Ole Jensen": {},
+    "Cools, R.": {
+      "orcid": "0000-0001-8994-5534"
+    },
+    "den Ouden, H.E.M.": {
+      "orcid": "0000-0001-7039-5130"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.34973/tdm3-2w47",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1371/journal.pbio.2005979",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001663",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001663",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Frontal network dynamics reflect neurocomputational mechanisms for reducing maladaptive biases in motivated action",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "6.86 GB (33 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Raw EEG recordings from a motivational Go/NoGo learning study investigating how frontal network dynamics help reduce maladaptive biases in motivated action. This BIDS release contains 32 complete 64-channel BrainVision recordings (60 EEG and 4 EOG channels) sampled at 500 Hz, with all original stimulus markers retained in the events tables. It is a subset of version 1 of the Radboud source release.",
+  "methods_description": "EEG was recorded at 500 Hz with 64 stored channels (60 EEG, 4 EOG) referenced online to the left mastoid. Participants performed a motivational Go/NoGo learning task. Signals are copied from the source without filtering, re-referencing, or resampling. Stimulus markers are converted to BIDS events tables.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Go/NoGo task"
+    },
+    {
+      "term": "motivated action"
+    },
+    {
+      "term": "frontal cortex"
+    },
+    {
+      "term": "reinforcement learning"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    }
+  ],
+  "source_hash": "2a5644ec187656088ca997a33944f9024a7f9300eea522a35e4552c01eb3f388"
+}
