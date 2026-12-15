@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Frontal network dynamics reflect neurocomputational mechanisms for reducing maladaptive biases in motivated action",
+  "description": "Raw EEG recordings from a motivational Go/NoGo learning study examining how frontal network dynamics support reducing maladaptive biases in motivated action. This subset contains 32 complete BrainVision recordings (60 EEG and 4 EOG channels) acquired at 500 Hz, with the full original stimulus marker sequence preserved in BIDS event tables. Signals are unfiltered and not re-referenced.",
+  "methods_description": "EEG was recorded with 64 stored channels (60 EEG, 4 EOG) at 500 Hz using BrainVision, with the left mastoid as the online reference. Signals were copied without filtering, re-referencing, resampling, or interpolation. All original stimulus markers were retained as BIDS events.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Swart, J.C.": {
       "orcid": "0000-0003-0989-332X"
@@ -17,6 +22,26 @@
       "orcid": "0000-0001-7039-5130"
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Go/NoGo task"
+    },
+    {
+      "term": "motivated action"
+    },
+    {
+      "term": "reinforcement learning"
+    },
+    {
+      "term": "frontal theta"
+    },
+    {
+      "term": "Pavlovian bias"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.34973/tdm3-2w47",
@@ -39,14 +64,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Frontal network dynamics reflect neurocomputational mechanisms for reducing maladaptive biases in motivated action",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "6.86 GB (33 files)"
   ],
@@ -57,31 +79,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "Raw EEG recordings from a motivational Go/NoGo learning study investigating how frontal network dynamics help reduce maladaptive biases in motivated action. This BIDS release contains 32 complete 64-channel BrainVision recordings (60 EEG and 4 EOG channels) sampled at 500 Hz, with all original stimulus markers retained in the events tables. It is a subset of version 1 of the Radboud source release.",
-  "methods_description": "EEG was recorded at 500 Hz with 64 stored channels (60 EEG, 4 EOG) referenced online to the left mastoid. Participants performed a motivational Go/NoGo learning task. Signals are copied from the source without filtering, re-referencing, or resampling. Stimulus markers are converted to BIDS events tables.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "Go/NoGo task"
-    },
-    {
-      "term": "motivated action"
-    },
-    {
-      "term": "frontal cortex"
-    },
-    {
-      "term": "reinforcement learning"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    }
-  ],
-  "source_hash": "2a5644ec187656088ca997a33944f9024a7f9300eea522a35e4552c01eb3f388"
+  "source_hash": "916c49276ec7edf34213567eb1458214c007db92d58c8d0203bbb5fc21543f2a"
 }
