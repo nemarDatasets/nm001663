@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001663-blue)](https://doi.org/10.82901/nemar.nm001663)
+
 Raw EEG subset from the motivational Go/NoGo study: 32 complete BrainVision recordings from version 1 of the Radboud source release, retained at the acquisition rate of 500 Hz.
 
 # Frontal network dynamics reflect neurocomputational mechanisms for reducing maladaptive biases in motivated action
