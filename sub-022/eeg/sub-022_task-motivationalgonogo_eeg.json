@@ -1,0 +1,15 @@
+{
+  "TaskName": "motivationalgonogo",
+  "TaskDescription": "Motivational Go/NoGo learning with multiple active response options.",
+  "SamplingFrequency": 500,
+  "PowerLineFrequency": "n/a",
+  "SoftwareFilters": "n/a",
+  "Manufacturer": "Brain Products",
+  "ManufacturersModelName": "actiCAP",
+  "EEGReference": "left mastoid",
+  "EEGGround": "forehead",
+  "EEGChannelCount": 60,
+  "EOGChannelCount": 4,
+  "RecordingDuration": 3346.86,
+  "RecordingType": "continuous"
+}

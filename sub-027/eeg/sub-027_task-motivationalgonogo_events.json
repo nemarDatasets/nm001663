@@ -1,0 +1,13 @@
+{
+  "onset": {
+    "Description": "Marker position minus one divided by sampling rate.",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Source marker size divided by sampling rate.",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Original BrainVision marker description. Every source marker represented in this table has type Stimulus. The source zero-based sample is round(onset * 500); marker size is round(duration * 500). Codes are preserved without inferred meanings."
+  }
+}

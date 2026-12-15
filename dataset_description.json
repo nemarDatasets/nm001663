@@ -1,0 +1,28 @@
+{
+  "Name": "Frontal network dynamics reflect neurocomputational mechanisms for reducing maladaptive biases in motivated action",
+  "BIDSVersion": "1.11.0",
+  "DatasetType": "raw",
+  "Version": "1.0.0",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Swart, J.C.",
+    "Michael J. Frank",
+    "Määttä, J.I.M.",
+    "Ole Jensen",
+    "Cools, R.",
+    "den Ouden, H.E.M."
+  ],
+  "EthicsApprovals": [
+    "All procedures were approved by the local ethics committee (CMO/METC Arnhem Nijmegen: CMO2014/288) and performed in accordance with the Helsinki Declaration of 1975. Subjects signed informed consent prior to participation."
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.34973/tdm3-2w47",
+      "URL": "https://data.ru.nl/collections/di/dccn/DSC_3017033.03_624/1",
+      "Version": "1"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1371/journal.pbio.2005979"
+  ]
+}
